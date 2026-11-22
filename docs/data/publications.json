@@ -5,10 +5,10 @@
     "openalex_id": "A5011421008",
     "stats": {
       "works_count": 58,
-      "cited_by_count": 1009,
+      "cited_by_count": 1160,
       "h_index": 13,
-      "i10_index": 15,
-      "2yr_mean_citedness": 15.083333333333334
+      "i10_index": 16,
+      "2yr_mean_citedness": 2.588235294117647
     }
   },
   "publications": [
@@ -118,6 +118,24 @@
       "open_access_url": "https://arxiv.org/pdf/2609.31862"
     },
     {
+      "title": "Learning to reconstruct quirky tracks",
+      "authors": [
+        "Q. Sha",
+        "Daniel Murnane",
+        "Max Fieg",
+        "Shelley Tong",
+        "Mark Zakharyan",
+        "Yaquan Fang",
+        "Daniel Whiteson"
+      ],
+      "date": "2026-07-06",
+      "doi": "https://doi.org/10.1103/dvzc-lgj1",
+      "type": "article",
+      "cited_by_count": 5,
+      "source": "Physical review. D/Physical review. D.",
+      "open_access_url": "https://doi.org/10.1103/dvzc-lgj1"
+    },
+    {
       "title": "Accelerating GNN Inference for the GNN4ITk Pipeline in ATLAS",
       "authors": [
         "Aleksandra Poreba",
@@ -188,24 +206,6 @@
       "open_access_url": null
     },
     {
-      "title": "Learning to reconstruct quirky tracks",
-      "authors": [
-        "Q. Sha",
-        "Daniel Murnane",
-        "Max Fieg",
-        "Shelley Tong",
-        "Mark Zakharyan",
-        "Yaquan Fang",
-        "Daniel Whiteson"
-      ],
-      "date": "2026-06-09",
-      "doi": "https://doi.org/10.1103/dvzc-lgj1",
-      "type": "article",
-      "cited_by_count": 5,
-      "source": "Physical review. D/Physical review. D.",
-      "open_access_url": "https://doi.org/10.1103/dvzc-lgj1"
-    },
-    {
       "title": "Hierarchical Graph Neural Networks for Particle Track Reconstruction",
       "authors": [
         "Ryan Liu",
@@ -218,7 +218,7 @@
       "date": "2026-04-01",
       "doi": "https://doi.org/10.1088/1742-6596/3206/1/012084",
       "type": "conference-paper",
-      "cited_by_count": 20,
+      "cited_by_count": 21,
       "source": "Journal of Physics Conference Series",
       "open_access_url": "https://doi.org/10.1088/1742-6596/3206/1/012084"
     },
@@ -292,13 +292,13 @@
         "N. Bostan",
         "Othmane Bouhali",
         "D. Bourilkov",
-        "Dominic Brailsford",
+        "D. Brailsford",
         "G. Brooijmans",
         "E. Brost",
         "M. B. Brunetti",
         "Q. Buat",
         "B. A. Bullard",
-        "Jackson Burzynski",
+        "J. C. Burzynski",
         "P. Calafiura",
         "Rodolfo Capdevilla",
         "Fabi\u00e1n Andr\u00e9s Casta\u00f1o",
@@ -332,7 +332,7 @@
         "Carlo Dallapiccola",
         "Daine L. Danielson",
         "S. Dasu",
-        "Gavin Davies",
+        "G. Davies",
         "K. De",
         "Patrick de Perio",
         "K. Dehmelt",
@@ -343,7 +343,7 @@
       "date": "2026-02-19",
       "doi": "https://doi.org/10.48550/arxiv.2602.17582",
       "type": "preprint",
-      "cited_by_count": 5,
+      "cited_by_count": 10,
       "source": "HAL",
       "open_access_url": "http://arxiv.org/pdf/2602.17582"
     },
@@ -612,9 +612,40 @@
       "date": "2025-03-06",
       "doi": "https://doi.org/10.1140/epjc/s10052-024-13701-w",
       "type": "article",
-      "cited_by_count": 271,
+      "cited_by_count": 292,
       "source": "The European Physical Journal C",
-      "open_access_url": "https://doi.org/10.1140/epjc/s10052-024-13701-w"
+      "open_access_url": "https://link.springer.com/content/pdf/10.1140/epjc/s10052-024-13701-w.pdf"
+    },
+    {
+      "title": "Physics Performance of the ATLAS GNN4ITk Track Reconstruction Chain",
+      "authors": [
+        "Sylvain Caillou",
+        "P. Calafiura",
+        "Xiangyang Ju",
+        "Daniel Murnane",
+        "T. M. Pham",
+        "Charline Rougier",
+        "J. Stark",
+        "A. Vallier"
+      ],
+      "date": "2024-05-06",
+      "doi": "https://doi.org/10.1051/epjconf/202429503030",
+      "type": "conference-paper",
+      "cited_by_count": 23,
+      "source": "EPJ Web of Conferences",
+      "open_access_url": "https://www.epj-conferences.org/articles/epjconf/pdf/2024/05/epjconf_chep2024_03030.pdf"
+    },
+    {
+      "title": "Influencer Loss: End-to-end Geometric Representation Learning for Track Reconstruction",
+      "authors": [
+        "Daniel Murnane"
+      ],
+      "date": "2024-05-06",
+      "doi": "https://doi.org/10.1051/epjconf/202429509016",
+      "type": "conference-paper",
+      "cited_by_count": 2,
+      "source": "EPJ Web of Conferences",
+      "open_access_url": "http://dx.doi.org/10.1051/epjconf/202429509016"
     },
     {
       "title": "A Language Model for Particle Tracking",
@@ -630,40 +661,9 @@
       "date": "2024-02-14",
       "doi": "https://doi.org/10.48550/arxiv.2402.10239",
       "type": "preprint",
-      "cited_by_count": 15,
+      "cited_by_count": 18,
       "source": "arXiv (Cornell University)",
       "open_access_url": "https://arxiv.org/pdf/2402.10239"
-    },
-    {
-      "title": "Physics Performance of the ATLAS GNN4ITk Track Reconstruction Chain",
-      "authors": [
-        "Sylvain Caillou",
-        "P. Calafiura",
-        "Xiangyang Ju",
-        "Daniel Murnane",
-        "T. M. Pham",
-        "Charline Rougier",
-        "J. Stark",
-        "A. Vallier"
-      ],
-      "date": "2024-01-01",
-      "doi": "https://doi.org/10.1051/epjconf/202429503030",
-      "type": "conference-paper",
-      "cited_by_count": 18,
-      "source": "EPJ Web of Conferences",
-      "open_access_url": "https://doi.org/10.1051/epjconf/202429503030"
-    },
-    {
-      "title": "Influencer Loss: End-to-end Geometric Representation Learning for Track Reconstruction",
-      "authors": [
-        "Daniel Murnane"
-      ],
-      "date": "2024-01-01",
-      "doi": "https://doi.org/10.1051/epjconf/202429509016",
-      "type": "conference-paper",
-      "cited_by_count": 2,
-      "source": "EPJ Web of Conferences",
-      "open_access_url": "http://dx.doi.org/10.1051/epjconf/202429509016"
     },
     {
       "title": "Equivariance Is Not All You Need: Characterizing the Utility of Equivariant Graph Neural Networks for Particle Physics Tasks",
@@ -674,7 +674,7 @@
       "date": "2023-11-06",
       "doi": "https://doi.org/10.48550/arxiv.2311.03094",
       "type": "preprint",
-      "cited_by_count": 6,
+      "cited_by_count": 7,
       "source": "arXiv (Cornell University)",
       "open_access_url": "https://arxiv.org/pdf/2311.03094"
     },
@@ -720,7 +720,7 @@
       "date": "2023-07-31",
       "doi": "https://doi.org/10.48550/arxiv.2307.16662",
       "type": "preprint",
-      "cited_by_count": 4,
+      "cited_by_count": 5,
       "source": "arXiv (Cornell University)",
       "open_access_url": "https://arxiv.org/pdf/2307.16662"
     },
@@ -823,7 +823,7 @@
       "date": "2023-02-01",
       "doi": "https://doi.org/10.1088/1742-6596/2438/1/012008",
       "type": "conference-paper",
-      "cited_by_count": 27,
+      "cited_by_count": 31,
       "source": "Journal of Physics Conference Series",
       "open_access_url": "https://iopscience.iop.org/article/10.1088/1742-6596/2438/1/012008/pdf"
     },
@@ -873,7 +873,7 @@
       "date": "2023-02-01",
       "doi": "https://doi.org/10.1088/1742-6596/2438/1/012121",
       "type": "conference-paper",
-      "cited_by_count": 11,
+      "cited_by_count": 12,
       "source": "Journal of Physics Conference Series",
       "open_access_url": "https://doi.org/10.1088/1742-6596/2438/1/012121"
     },
@@ -887,7 +887,7 @@
         "Alina Lazar",
         "Daniel Murnane",
         "Andreas Salzburger",
-        "Tilo Wettig B"
+        "Tilo Wettig"
       ],
       "date": "2022-12-03",
       "doi": "https://doi.org/10.22323/1.414.0227",
@@ -930,7 +930,7 @@
       "date": "2022-03-23",
       "doi": "https://doi.org/10.48550/arxiv.2203.12852",
       "type": "preprint",
-      "cited_by_count": 59,
+      "cited_by_count": 76,
       "source": "arXiv (Cornell University)",
       "open_access_url": "https://arxiv.org/pdf/2203.12852"
     },
@@ -952,7 +952,7 @@
       "date": "2022-03-11",
       "doi": "https://doi.org/10.48550/arxiv.2203.06153",
       "type": "preprint",
-      "cited_by_count": 42,
+      "cited_by_count": 54,
       "source": "arXiv (Cornell University)",
       "open_access_url": "https://arxiv.org/pdf/2203.06153"
     },
@@ -987,27 +987,9 @@
       "date": "2021-10-01",
       "doi": "https://doi.org/10.1140/epjc/s10052-021-09675-8",
       "type": "article",
-      "cited_by_count": 118,
+      "cited_by_count": 144,
       "source": "The European Physical Journal C",
       "open_access_url": "https://link.springer.com/content/pdf/10.1140/epjc/s10052-021-09675-8.pdf"
-    },
-    {
-      "title": "Convergent Bayesian global fits of 4D composite Higgs models",
-      "authors": [
-        "Ethan Carragher",
-        "Will J. Handley",
-        "Daniel Murnane",
-        "Peter Stangl",
-        "Wei Su",
-        "Martin J. White",
-        "Anthony G. Williams"
-      ],
-      "date": "2021-05-01",
-      "doi": "https://doi.org/10.1007/jhep05(2021)237",
-      "type": "article",
-      "cited_by_count": 6,
-      "source": "Journal of High Energy Physics",
-      "open_access_url": "https://link.springer.com/content/pdf/10.1007/JHEP05(2021)237.pdf"
     },
     {
       "title": "Graph Neural Network for Object Reconstruction in Liquid Argon Time Projection Chambers",
@@ -1030,12 +1012,30 @@
         "Xiangyang Ju",
         "Daniel Murnane"
       ],
-      "date": "2021-01-01",
+      "date": "2021-08-23",
       "doi": "https://doi.org/10.1051/epjconf/202125103054",
       "type": "conference-paper",
-      "cited_by_count": 16,
+      "cited_by_count": 20,
       "source": "EPJ Web of Conferences",
       "open_access_url": "https://www.epj-conferences.org/articles/epjconf/pdf/2021/05/epjconf_chep2021_03054.pdf"
+    },
+    {
+      "title": "Convergent Bayesian global fits of 4D composite Higgs models",
+      "authors": [
+        "Ethan Carragher",
+        "Will J. Handley",
+        "Daniel Murnane",
+        "Peter Stangl",
+        "Wei Su",
+        "Martin J. White",
+        "Anthony G. Williams"
+      ],
+      "date": "2021-05-01",
+      "doi": "https://doi.org/10.1007/jhep05(2021)237",
+      "type": "article",
+      "cited_by_count": 7,
+      "source": "Journal of High Energy Physics",
+      "open_access_url": "https://link.springer.com/content/pdf/10.1007/JHEP05(2021)237.pdf"
     },
     {
       "title": "25th International Conference on Computing in High Energy & Nuclear Physics",
@@ -1048,6 +1048,23 @@
       "cited_by_count": 0,
       "source": "CERN Document Server (European Organization for Nuclear Research)",
       "open_access_url": null
+    },
+    {
+      "title": "Minimal 4D Composite Higgs Models Under Current LHC Constraints",
+      "authors": [
+        "Ethan Carragher",
+        "Daniel Murnane",
+        "Peter Stangl",
+        "Wei Su",
+        "Martin J. White",
+        "Anthony G. Williams"
+      ],
+      "date": "2020-11-16",
+      "doi": "https://doi.org/10.1051/epjconf/202024506006",
+      "type": "conference-paper",
+      "cited_by_count": 0,
+      "source": "EPJ Web of Conferences",
+      "open_access_url": "https://www.epj-conferences.org/articles/epjconf/pdf/2020/21/epjconf_chep2020_06006.pdf"
     },
     {
       "title": "Track Seeding and Labelling with Embedded-space Graph Neural Networks",
@@ -1075,7 +1092,7 @@
       "date": "2020-06-30",
       "doi": "https://doi.org/10.48550/arxiv.2007.00149",
       "type": "preprint",
-      "cited_by_count": 45,
+      "cited_by_count": 53,
       "source": "arXiv (Cornell University)",
       "open_access_url": "https://arxiv.org/pdf/2007.00149"
     },
@@ -1109,26 +1126,9 @@
       "date": "2020-03-25",
       "doi": "https://doi.org/10.48550/arxiv.2003.11603",
       "type": "preprint",
-      "cited_by_count": 142,
+      "cited_by_count": 159,
       "source": "arXiv (Cornell University)",
       "open_access_url": "https://arxiv.org/pdf/2003.11603"
-    },
-    {
-      "title": "Minimal 4D Composite Higgs Models Under Current LHC Constraints",
-      "authors": [
-        "Ethan Carragher",
-        "Daniel Murnane",
-        "Peter Stangl",
-        "Wei Su",
-        "Martin J. White",
-        "Anthony G. Williams"
-      ],
-      "date": "2020-01-01",
-      "doi": "https://doi.org/10.1051/epjconf/202024506006",
-      "type": "conference-paper",
-      "cited_by_count": 0,
-      "source": "EPJ Web of Conferences",
-      "open_access_url": "https://www.epj-conferences.org/articles/epjconf/pdf/2020/21/epjconf_chep2020_06006.pdf"
     },
     {
       "title": "Exploring fine-tuning of the Next-to-Minimal Composite Higgs Model",
@@ -1179,7 +1179,7 @@
       "date": "2017-11-01",
       "doi": "https://doi.org/10.1140/epjc/s10052-017-5285-8",
       "type": "article",
-      "cited_by_count": 117,
+      "cited_by_count": 126,
       "source": "The European Physical Journal C",
       "open_access_url": "https://link.springer.com/content/pdf/10.1140/epjc/s10052-017-5285-8.pdf"
     },
@@ -1211,5 +1211,5 @@
       "open_access_url": "https://link.springer.com/content/pdf/10.1007/JHEP09(2017)049.pdf"
     }
   ],
-  "last_updated": "2026-11-15T05:19:49.342395Z"
+  "last_updated": "2026-11-22T05:35:17.546266Z"
 }

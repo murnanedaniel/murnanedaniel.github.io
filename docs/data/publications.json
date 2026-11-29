@@ -5,7 +5,7 @@
     "openalex_id": "A5011421008",
     "stats": {
       "works_count": 58,
-      "cited_by_count": 1160,
+      "cited_by_count": 1169,
       "h_index": 13,
       "i10_index": 16,
       "2yr_mean_citedness": 2.588235294117647
@@ -26,7 +26,7 @@
         "Jeremy Couthures",
         "Joe George",
         "Cary Randazzo",
-        "Juerg Beringer",
+        "J. Beringer",
         "Daniel Murnane",
         "G. Facini"
       ],
@@ -34,7 +34,7 @@
       "doi": "https://doi.org/10.48550/arxiv.2610.37697",
       "type": "preprint",
       "cited_by_count": 0,
-      "source": "arXiv (Cornell University)",
+      "source": "arXiv",
       "open_access_url": "https://arxiv.org/pdf/2610.37697"
     },
     {
@@ -53,7 +53,7 @@
       "doi": "https://doi.org/10.48550/arxiv.2610.13876",
       "type": "preprint",
       "cited_by_count": 0,
-      "source": "arXiv (Cornell University)",
+      "source": "arXiv",
       "open_access_url": "https://arxiv.org/pdf/2610.13876"
     },
     {
@@ -63,7 +63,7 @@
         "Daniel Murnane",
         "Hosein Hashemi",
         "U. Klein",
-        "O. Kuchinskaia",
+        "J. Krupa",
         "J. Gro\u00dfe-Knetter",
         "L. Heinrich",
         "H. Kagan"
@@ -86,7 +86,7 @@
         "P. Gessinger-Befurt",
         "Andreas Stefl",
         "Jeremy Couthures",
-        "Andreas Salzburger",
+        "A. Salzburger",
         "L. Heinrich",
         "M. Kagan",
         "Markus Elsing"
@@ -95,7 +95,7 @@
       "doi": "https://doi.org/10.48550/arxiv.2609.32479",
       "type": "preprint",
       "cited_by_count": 1,
-      "source": "arXiv (Cornell University)",
+      "source": "arXiv",
       "open_access_url": "https://arxiv.org/pdf/2609.32479"
     },
     {
@@ -114,7 +114,7 @@
       "doi": "https://doi.org/10.48550/arxiv.2609.31862",
       "type": "preprint",
       "cited_by_count": 4,
-      "source": "arXiv (Cornell University)",
+      "source": "arXiv",
       "open_access_url": "https://arxiv.org/pdf/2609.31862"
     },
     {
@@ -218,7 +218,7 @@
       "date": "2026-04-01",
       "doi": "https://doi.org/10.1088/1742-6596/3206/1/012084",
       "type": "conference-paper",
-      "cited_by_count": 21,
+      "cited_by_count": 20,
       "source": "Journal of Physics Conference Series",
       "open_access_url": "https://doi.org/10.1088/1742-6596/3206/1/012084"
     },
@@ -469,7 +469,7 @@
         "Julia Frances Allen",
         "C. Flores",
         "P. P. Allport",
-        "Alberto Aloisio",
+        "A. Aloisio",
         "F. Alonso",
         "C. Alpigiani",
         "M. Alvarez Estevez",
@@ -580,7 +580,7 @@
         "Julia Frances Allen",
         "C. Flores",
         "P. P. Allport",
-        "Alberto Aloisio",
+        "A. Aloisio",
         "F. Alonso",
         "C. Alpigiani",
         "M. Alvarez Estevez",
@@ -612,7 +612,7 @@
       "date": "2025-03-06",
       "doi": "https://doi.org/10.1140/epjc/s10052-024-13701-w",
       "type": "article",
-      "cited_by_count": 292,
+      "cited_by_count": 296,
       "source": "The European Physical Journal C",
       "open_access_url": "https://link.springer.com/content/pdf/10.1140/epjc/s10052-024-13701-w.pdf"
     },
@@ -631,7 +631,7 @@
       "date": "2024-05-06",
       "doi": "https://doi.org/10.1051/epjconf/202429503030",
       "type": "conference-paper",
-      "cited_by_count": 23,
+      "cited_by_count": 25,
       "source": "EPJ Web of Conferences",
       "open_access_url": "https://www.epj-conferences.org/articles/epjconf/pdf/2024/05/epjconf_chep2024_03030.pdf"
     },
@@ -645,7 +645,7 @@
       "type": "conference-paper",
       "cited_by_count": 2,
       "source": "EPJ Web of Conferences",
-      "open_access_url": "http://dx.doi.org/10.1051/epjconf/202429509016"
+      "open_access_url": "https://www.epj-conferences.org/10.1051/epjconf/202429509016/pdf"
     },
     {
       "title": "A Language Model for Particle Tracking",
@@ -662,7 +662,7 @@
       "doi": "https://doi.org/10.48550/arxiv.2402.10239",
       "type": "preprint",
       "cited_by_count": 18,
-      "source": "arXiv (Cornell University)",
+      "source": "arXiv",
       "open_access_url": "https://arxiv.org/pdf/2402.10239"
     },
     {
@@ -675,7 +675,7 @@
       "doi": "https://doi.org/10.48550/arxiv.2311.03094",
       "type": "preprint",
       "cited_by_count": 7,
-      "source": "arXiv (Cornell University)",
+      "source": "arXiv",
       "open_access_url": "https://arxiv.org/pdf/2311.03094"
     },
     {
@@ -697,22 +697,6 @@
       "open_access_url": null
     },
     {
-      "title": "Deep Learning for Tritium Detection Using Scientific CCDs",
-      "authors": [
-        "E. Rofors",
-        "R.J. Cooper",
-        "R. Heller",
-        "Daniel Murnane",
-        "Benjamin Philip Nachman"
-      ],
-      "date": "2023-11-04",
-      "doi": "https://doi.org/10.1109/nssmicrtsd49126.2023.10338219",
-      "type": "conference-abstract",
-      "cited_by_count": 0,
-      "source": "IEEE Nuclear Science Symposium and Medical Imaging Conference (NSS/MIC)",
-      "open_access_url": null
-    },
-    {
       "title": "Graph Structure from Point Clouds: Geometric Attention is All You Need",
       "authors": [
         "Daniel Murnane"
@@ -721,7 +705,7 @@
       "doi": "https://doi.org/10.48550/arxiv.2307.16662",
       "type": "preprint",
       "cited_by_count": 5,
-      "source": "arXiv (Cornell University)",
+      "source": "arXiv",
       "open_access_url": "https://arxiv.org/pdf/2307.16662"
     },
     {
@@ -756,7 +740,7 @@
       "date": "2023-06-26",
       "doi": "https://doi.org/10.5281/zenodo.8119762",
       "type": "conference-paper",
-      "cited_by_count": 9,
+      "cited_by_count": 7,
       "source": "HAL",
       "open_access_url": "https://hal.science/hal-03793565"
     },
@@ -788,7 +772,7 @@
       "date": "2023-02-01",
       "doi": "https://doi.org/10.1088/1742-6596/2438/1/012091",
       "type": "conference-paper",
-      "cited_by_count": 3,
+      "cited_by_count": 1,
       "source": "Journal of Physics Conference Series",
       "open_access_url": "https://iopscience.iop.org/article/10.1088/1742-6596/2438/1/012091/pdf"
     },
@@ -886,7 +870,7 @@
         "Xiangyang Ju",
         "Alina Lazar",
         "Daniel Murnane",
-        "Andreas Salzburger",
+        "A. Salzburger",
         "Tilo Wettig"
       ],
       "date": "2022-12-03",
@@ -910,7 +894,7 @@
       "doi": "https://doi.org/10.48550/arxiv.2210.12247",
       "type": "preprint",
       "cited_by_count": 6,
-      "source": "arXiv (Cornell University)",
+      "source": "arXiv",
       "open_access_url": "https://arxiv.org/pdf/2210.12247"
     },
     {
@@ -930,8 +914,8 @@
       "date": "2022-03-23",
       "doi": "https://doi.org/10.48550/arxiv.2203.12852",
       "type": "preprint",
-      "cited_by_count": 76,
-      "source": "arXiv (Cornell University)",
+      "cited_by_count": 78,
+      "source": "arXiv",
       "open_access_url": "https://arxiv.org/pdf/2203.12852"
     },
     {
@@ -952,8 +936,8 @@
       "date": "2022-03-11",
       "doi": "https://doi.org/10.48550/arxiv.2203.06153",
       "type": "preprint",
-      "cited_by_count": 54,
-      "source": "arXiv (Cornell University)",
+      "cited_by_count": 55,
+      "source": "arXiv",
       "open_access_url": "https://arxiv.org/pdf/2203.06153"
     },
     {
@@ -1092,8 +1076,8 @@
       "date": "2020-06-30",
       "doi": "https://doi.org/10.48550/arxiv.2007.00149",
       "type": "preprint",
-      "cited_by_count": 53,
-      "source": "arXiv (Cornell University)",
+      "cited_by_count": 52,
+      "source": "arXiv",
       "open_access_url": "https://arxiv.org/pdf/2007.00149"
     },
     {
@@ -1126,8 +1110,8 @@
       "date": "2020-03-25",
       "doi": "https://doi.org/10.48550/arxiv.2003.11603",
       "type": "preprint",
-      "cited_by_count": 159,
-      "source": "arXiv (Cornell University)",
+      "cited_by_count": 164,
+      "source": "arXiv",
       "open_access_url": "https://arxiv.org/pdf/2003.11603"
     },
     {
@@ -1152,8 +1136,8 @@
       "date": "2019-01-01",
       "doi": "https://doi.org/10.13140/rg.2.2.27345.28005",
       "type": "preprint",
-      "cited_by_count": 2,
-      "source": "arXiv (Cornell University)",
+      "cited_by_count": 3,
+      "source": "arXiv",
       "open_access_url": "https://arxiv.org/pdf/2606.18364"
     },
     {
@@ -1179,7 +1163,7 @@
       "date": "2017-11-01",
       "doi": "https://doi.org/10.1140/epjc/s10052-017-5285-8",
       "type": "article",
-      "cited_by_count": 126,
+      "cited_by_count": 127,
       "source": "The European Physical Journal C",
       "open_access_url": "https://link.springer.com/content/pdf/10.1140/epjc/s10052-017-5285-8.pdf"
     },
@@ -1206,10 +1190,10 @@
       "date": "2017-09-01",
       "doi": "https://doi.org/10.1007/jhep09(2017)049",
       "type": "article",
-      "cited_by_count": 8,
+      "cited_by_count": 7,
       "source": "Journal of High Energy Physics",
       "open_access_url": "https://link.springer.com/content/pdf/10.1007/JHEP09(2017)049.pdf"
     }
   ],
-  "last_updated": "2026-11-22T05:35:17.546266Z"
+  "last_updated": "2026-11-29T06:05:56.326289Z"
 }

@@ -4,8 +4,8 @@
     "orcid": "0000-0003-4046-4822",
     "openalex_id": "A5011421008",
     "stats": {
-      "works_count": 58,
-      "cited_by_count": 1169,
+      "works_count": 59,
+      "cited_by_count": 1182,
       "h_index": 13,
       "i10_index": 16,
       "2yr_mean_citedness": 2.588235294117647
@@ -232,7 +232,7 @@
       "date": "2026-04-01",
       "doi": "https://doi.org/10.1088/1742-6596/3206/1/012093",
       "type": "conference-paper",
-      "cited_by_count": 13,
+      "cited_by_count": 14,
       "source": "Journal of Physics Conference Series",
       "open_access_url": "https://doi.org/10.1088/1742-6596/3206/1/012093"
     },
@@ -345,7 +345,26 @@
       "type": "preprint",
       "cited_by_count": 10,
       "source": "HAL",
-      "open_access_url": "http://arxiv.org/pdf/2602.17582"
+      "open_access_url": "https://arxiv.org/pdf/2602.17582"
+    },
+    {
+      "title": "ColliderML: The First Release of an OpenDataDetector High-Luminosity Physics Benchmark Dataset",
+      "authors": [
+        "Do\u011fa Elitez",
+        "P. Gessinger-Befurt",
+        "Daniel Murnane",
+        "Marcus Selchou Raaholt",
+        "Andreas Salzburger",
+        "Stine Kofoed Skov",
+        "Andreas Stefl",
+        "Anna Zaborowska"
+      ],
+      "date": "2025-12-17",
+      "doi": "https://doi.org/10.48550/arxiv.2512.15230",
+      "type": "preprint",
+      "cited_by_count": 9,
+      "source": "arXiv",
+      "open_access_url": "https://arxiv.org/pdf/2512.15230"
     },
     {
       "title": "Collider 2031: A platform and fiction for exploring future technologies in collider physics",
@@ -612,7 +631,7 @@
       "date": "2025-03-06",
       "doi": "https://doi.org/10.1140/epjc/s10052-024-13701-w",
       "type": "article",
-      "cited_by_count": 296,
+      "cited_by_count": 299,
       "source": "The European Physical Journal C",
       "open_access_url": "https://link.springer.com/content/pdf/10.1140/epjc/s10052-024-13701-w.pdf"
     },
@@ -655,7 +674,7 @@
         "P. Calafiura",
         "Alina Lazar",
         "Daniel Murnane",
-        "Pham, Minh-Tuan",
+        "Minh-Tuan Pham",
         "Xiangyang Ju"
       ],
       "date": "2024-02-14",
@@ -1195,5 +1214,5 @@
       "open_access_url": "https://link.springer.com/content/pdf/10.1007/JHEP09(2017)049.pdf"
     }
   ],
-  "last_updated": "2026-11-29T06:05:56.326289Z"
+  "last_updated": "2026-12-06T06:18:43.767860Z"
 }
